@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls /Users/antondanilov/Desktop/apps_cpastore/BuildingFlow/BuildingFlow/*.swift | sort)",
+      "Bash(xcodebuild -scheme BuildingFlow -destination 'generic/platform=iOS Simulator' -configuration Debug CODE_SIGNING_ALLOWED=NO 2>&1 | tail -60)",
+      "Bash(sudo xcode-select:*)",
+      "Bash(DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer xcodebuild -project /Users/antondanilov/Desktop/apps_cpastore/BuildingFlow/BuildingFlow.xcodeproj -scheme BuildingFlow -destination 'generic/platform=iOS Simulator' CODE_SIGNING_ALLOWED=NO 2>&1 | grep -E \"\\(error:|BUILD SUCCEEDED|BUILD FAILED\\)\" | head -50)"
+    ]
+  }
+}
